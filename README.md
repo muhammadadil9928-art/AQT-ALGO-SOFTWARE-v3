@@ -1,1 +1,3 @@
-# AQT-ALGO-SOFTWARE-v3
+
+
+Use Codemagic with codemagic.yaml. Upload Android keystore in Code signing to build signed release APK.
